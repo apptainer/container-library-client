@@ -1,7 +1,7 @@
 github.com/apptainer/json-resp v0.10.0 h1:WFomRI6HYMcRs30dRlAm7UgohXTOeo1UsHkvdaJon1Q=
 github.com/apptainer/json-resp v0.10.0/go.mod h1:uFWuRQk/tx2Ahz3VTEX/oEj8BYb1O6OWSfFtFEt4Drw=
-github.com/apptainer/sif/v2 v2.25.0 h1:JEwaXz+RvpziW3SIfKlYkQcfW5eYE16+B++iBPIUkKY=
-github.com/apptainer/sif/v2 v2.25.0/go.mod h1:0MJawAYt/+87JLNL3mcMPblwNR/NY4V/H73V8JIBVPk=
+github.com/apptainer/sif/v2 v2.26.0 h1:e+ZMdFgU6aU9uKswYUryo6NzBSx7zgWTKuHyhjpfgOo=
+github.com/apptainer/sif/v2 v2.26.0/go.mod h1:5lxyXcHvGqRjbUbw7Frggo4LSrKGQsKxD2UbM8/T8C8=
 github.com/blang/semver/v4 v4.0.0 h1:1PFHFE6yCCTv8C1TeyNNarDzntLi7wMI5i/pzqYIsAM=
 github.com/blang/semver/v4 v4.0.0/go.mod h1:IbckMUScFkM3pff0VJDNKRiT6TG/YpiHIM2yvyW5YoQ=
 github.com/go-log/log v0.2.0 h1:z8i91GBudxD5L3RmF0KVpetCbcGWAV7q1Tw1eRwQM9Q=

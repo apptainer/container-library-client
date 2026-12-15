@@ -4,7 +4,7 @@ go 1.26.5
 
 require (
 	github.com/apptainer/json-resp v0.10.0
-	github.com/apptainer/sif/v2 v2.25.0
+	github.com/apptainer/sif/v2 v2.26.0
 	github.com/blang/semver/v4 v4.0.0
 	github.com/go-log/log v0.2.0
 	github.com/opencontainers/go-digest v1.0.0
